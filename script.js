@@ -292,7 +292,7 @@ resize(); addEventListener("resize",resize); syncMotionAnimation();
     gsap.to('.story-ring',{rotation:reducedMotion?0:180,ease:'none',scrollTrigger:{trigger:'#vision',start:'top top',end:'bottom bottom',scrub:1}});
   }
   const reveal=document.getElementById('emailReveal'), address=document.getElementById('emailAddress');
-  if(reveal) reveal.addEventListener('click',()=>{address.hidden=false;reveal.hidden=true;window.location.href='mailto:aravi.nano@gmail.com';});
+  if(reveal) reveal.addEventListener('click',()=>{address.hidden=false;reveal.hidden=true;window.location.href='mailto:aravi2nano@gmail.com';});
 })();
 
 /* Final interaction fixes */
